@@ -33,5 +33,5 @@ Devices: 1 Cisco 2911 router, 3 Cisco 2960 switches, 4 servers, 12 PCs.
 - SSH, passwords and switch port security
 - Wi-Fi access points in each block
 - A second router or link for redundancy
-- Email and Syslog servers
- by Gokul R ,kabbadi_gokul_007
+- Email and Syslog servers,
+- by Gokul R ,kabbadi_gokul_007
