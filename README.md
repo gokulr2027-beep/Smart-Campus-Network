@@ -3,7 +3,7 @@
 A Cisco Packet Tracer (8.2.2) design connecting three college blocks through one router.
 
 ## Topology
-![Smart Campus Network topology diagram](topology.png)
+
 
 | Block | Network | Gateway (CORE-R1) | Switch | Servers | PCs |
 |---|---|---|---|---|---|
